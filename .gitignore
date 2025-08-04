@@ -1,0 +1,13 @@
+node_modules/
+package-lock.json
+
+data.json
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+*.log
+.DS_Store 
